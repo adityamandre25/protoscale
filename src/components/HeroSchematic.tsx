@@ -121,7 +121,7 @@ export function HeroSchematic() {
             fill="none"
           />
 
-          {/* Center: BuildForME Engineering Core */}
+          {/* Center: ProtoScale Engineering Core */}
           <rect
             x="170"
             y="38"
@@ -141,7 +141,7 @@ export function HeroSchematic() {
             fontFamily="var(--font-mono)"
             letterSpacing="0.1em"
           >
-            BUILDFORME
+            PROTOSCALE
           </text>
           <text
             x="233"

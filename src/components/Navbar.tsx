@@ -33,13 +33,13 @@ export function Navbar() {
         <a
           href="#"
           className="group inline-flex items-center gap-3 focus:outline-none"
-          aria-label="BuildForME home"
+          aria-label="ProtoScale home"
         >
           <span className="relative flex h-7 w-7 items-center justify-center rounded-md border border-white/15 bg-[#0C0D10] group-hover:border-[#3B82F6]/60 transition-colors">
             <span className="h-2 w-2 rounded-[2px] bg-[#3B82F6] shadow-[0_0_12px_#3B82F6]" />
           </span>
           <span className="font-display text-lg font-semibold tracking-tight text-white">
-            BuildFor<span className="text-[#60A5FA]">ME</span>
+            Proto<span className="text-[#60A5FA]">Scale</span>
           </span>
           <span className="hidden lg:inline-flex items-center gap-1.5 ml-2 pl-3 border-l border-white/10 font-mono text-[11px] uppercase tracking-widest text-zinc-500">
             <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse" />

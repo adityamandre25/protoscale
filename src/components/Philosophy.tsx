@@ -58,7 +58,7 @@ export function Philosophy() {
               <p>
                 We are not another generic website agency or AI wrapper shop.{" "}
                 <span className="text-white font-medium">
-                  BuildForME is the engineering layer
+                  ProtoScale is the engineering layer
                 </span>{" "}
                 that takes your raw idea or early prototype and engineers it
                 into a resilient, scalable system built for the real world.
@@ -76,7 +76,7 @@ export function Philosophy() {
                 AI-Generated Prototype
               </div>
               <div className="hidden md:block md:col-span-5 text-[#60A5FA]">
-                BuildForME Production Engineering
+                ProtoScale Production Engineering
               </div>
             </div>
 

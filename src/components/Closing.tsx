@@ -36,13 +36,13 @@ export function Closing() {
         <div className="pt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-zinc-500">
           <div className="flex items-center gap-3">
             <span className="font-display font-semibold text-zinc-300">
-              BuildFor<span className="text-[#60A5FA]">ME</span>
+              Proto<span className="text-[#60A5FA]">Scale</span>
             </span>
             <span>·</span>
             <span>You bring the idea. We build the rest.</span>
           </div>
           <div className="font-mono">
-            © 2026 BuildForME Engineering Studio
+            © 2026 ProtoScale Engineering Studio
           </div>
         </div>
       </div>

@@ -146,7 +146,7 @@ export async function POST(req: NextRequest) {
   // 6. Verify Resend configuration (never fake success)
   const apiKey = process.env.RESEND_API_KEY;
   if (!apiKey || apiKey === "re_your_api_key_here") {
-    console.error("[BuildForME] RESEND_API_KEY is not configured.");
+    console.error("[ProtoScale] RESEND_API_KEY is not configured.");
     return NextResponse.json(
       {
         ok: false,
@@ -161,7 +161,7 @@ export async function POST(req: NextRequest) {
     process.env.CONTACT_TO_EMAIL?.trim() || "adityamandre133@gmail.com";
   const fromEmail =
     process.env.RESEND_FROM_EMAIL?.trim() ||
-    "BuildForME <onboarding@resend.dev>";
+    "ProtoScale <onboarding@resend.dev>";
 
   const timestampIso = new Date().toISOString();
   const timestampReadable = new Date().toUTCString();
@@ -178,9 +178,9 @@ export async function POST(req: NextRequest) {
       from: fromEmail,
       to: [toEmail],
       replyTo: email,
-      subject: `[BuildForME] New Project Inquiry — ${name} (${category})`,
+      subject: `[ProtoScale] New Project Inquiry — ${name} (${category})`,
       text: [
-        "New Project Inquiry — BuildForME",
+        "New Project Inquiry — ProtoScale",
         "==================================",
         `Name:      ${name}`,
         `Email:     ${email}`,
@@ -193,7 +193,7 @@ export async function POST(req: NextRequest) {
       html: `
         <div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background:#060608; color:#f4f4f6; padding:32px; border-radius:12px;">
           <p style="font-family:monospace; font-size:12px; color:#60a5fa; letter-spacing:0.1em; text-transform:uppercase; margin:0 0 12px;">
-            BuildForME // New Project Inquiry
+            ProtoScale // New Project Inquiry
           </p>
           <h1 style="font-size:22px; margin:0 0 24px; color:#ffffff;">${safeName} wants to build something</h1>
           <table style="width:100%; border-collapse:collapse; margin-bottom:24px; font-size:14px;">
@@ -225,7 +225,7 @@ export async function POST(req: NextRequest) {
     });
 
     if (error) {
-      console.error("[BuildForME] Resend error:", error);
+      console.error("[ProtoScale] Resend error:", error);
       return NextResponse.json(
         {
           ok: false,
@@ -244,7 +244,7 @@ export async function POST(req: NextRequest) {
       timestamp: timestampIso,
     });
   } catch (err) {
-    console.error("[BuildForME] Unexpected email delivery error:", err);
+    console.error("[ProtoScale] Unexpected email delivery error:", err);
     return NextResponse.json(
       {
         ok: false,

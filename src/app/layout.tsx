@@ -21,11 +21,11 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "BuildForME — You bring the idea. We build the rest.",
+  title: "ProtoScale — You bring the idea. We build the rest.",
   description:
     "Everyone can build a prototype. We engineer products for the real world. Software, scalable backends, AI systems, hardware, IoT, robotics, and custom engineering.",
   keywords: [
-    "BuildForME",
+    "ProtoScale",
     "product engineering studio",
     "software engineering",
     "AI systems",
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     "prototype to production",
   ],
   openGraph: {
-    title: "BuildForME — You bring the idea. We build the rest.",
+    title: "ProtoScale — You bring the idea. We build the rest.",
     description:
       "Everyone can build a prototype. We engineer products for the real world.",
     type: "website",

@@ -1,8 +1,8 @@
-# BuildForME
+# ProtoScale
 
 **You bring the idea. We build the rest.**
 
-Production-ready website for **BuildForME** — an engineering studio bridging the gap between AI-generated prototypes and real-world software, AI systems, scalable backends, hardware, embedded systems, IoT, and robotics.
+Production-ready website for **ProtoScale** — an engineering studio bridging the gap between AI-generated prototypes and real-world software, AI systems, scalable backends, hardware, embedded systems, IoT, and robotics.
 
 ---
 
@@ -31,10 +31,10 @@ Production-ready website for **BuildForME** — an engineering studio bridging t
    Fill in your Resend credentials in `.env.local`:
    ```env
    RESEND_API_KEY=re_your_actual_api_key
-   RESEND_FROM_EMAIL="BuildForME <onboarding@resend.dev>"
+   RESEND_FROM_EMAIL="ProtoScale <onboarding@resend.dev>"
    CONTACT_TO_EMAIL=adityamandre133@gmail.com
    ```
-   > **Note on Resend**: With `onboarding@resend.dev`, Resend only allows sending to the email address that owns the Resend account. For production delivery to any recipient, verify your custom domain in the Resend dashboard and update `RESEND_FROM_EMAIL` (e.g., `BuildForME <hello@yourdomain.com>`).
+   > **Note on Resend**: With `onboarding@resend.dev`, Resend only allows sending to the email address that owns the Resend account. For production delivery to any recipient, verify your custom domain in the Resend dashboard and update `RESEND_FROM_EMAIL` (e.g., `ProtoScale <hello@yourdomain.com>`).
 
 3. **Run the development server**:
    ```bash
