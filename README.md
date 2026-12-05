@@ -46,8 +46,3 @@ npm run start         # Run production server
 
 ---
 
-## Deployment (Vercel / Node)
-
-1. Push to `https://github.com/adityamandre25/protoscale`.
-2. Import the repository in Vercel (or your Node hosting provider).
-3. Deploy.
