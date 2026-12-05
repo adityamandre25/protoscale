@@ -4,6 +4,8 @@
 
 Production-ready website for **ProtoScale** — an engineering studio bridging the gap between AI-generated prototypes and real-world software, AI systems, scalable backends, hardware, embedded systems, IoT, and robotics.
 
+Repository: [github.com/adityamandre25/protoscale](https://github.com/adityamandre25/protoscale)
+
 ---
 
 ## Tech Stack
@@ -11,36 +13,36 @@ Production-ready website for **ProtoScale** — an engineering studio bridging t
 - **Framework**: Next.js 16 (App Router) + React 19 + TypeScript
 - **Styling**: Tailwind CSS v4 + custom obsidian/charcoal engineering design system
 - **Typography**: `Space Grotesk` (display), `Inter` (body), `JetBrains Mono` (telemetry & indices)
-- **Email Delivery**: Resend (`resend` SDK) via server-side Route Handler (`POST /api/submit`)
+- **Contact**: Direct **Connect to** Gmail compose box (`adityamandre133@gmail.com`), plus an optional server-side `POST /api/submit` Resend endpoint
 - **Icons**: `lucide-react`
 
 ---
 
 ## Local Setup
 
-1. **Install dependencies**:
+1. **Clone and install dependencies**:
    ```bash
+   git clone https://github.com/adityamandre25/protoscale.git
+   cd protoscale
    npm install
    ```
 
-2. **Configure environment variables**:
+2. **Run the development server**:
+   ```bash
+   npm run dev
+   ```
+   Open [http://localhost:3000](http://localhost:3000).
+
+3. **Optional — Environment variables (only needed if using `POST /api/submit` with Resend)**:
    Copy `.env.example` to `.env.local`:
    ```bash
    cp .env.example .env.local
    ```
-   Fill in your Resend credentials in `.env.local`:
    ```env
    RESEND_API_KEY=re_your_actual_api_key
    RESEND_FROM_EMAIL="ProtoScale <onboarding@resend.dev>"
    CONTACT_TO_EMAIL=adityamandre133@gmail.com
    ```
-   > **Note on Resend**: With `onboarding@resend.dev`, Resend only allows sending to the email address that owns the Resend account. For production delivery to any recipient, verify your custom domain in the Resend dashboard and update `RESEND_FROM_EMAIL` (e.g., `ProtoScale <hello@yourdomain.com>`).
-
-3. **Run the development server**:
-   ```bash
-   npm run dev
-   ```
-   Open [http://localhost:3000](http://localhost:3000).
 
 ---
 
@@ -55,19 +57,16 @@ npm run start         # Run production server
 
 ---
 
-## Form & Security Architecture (`POST /api/submit`)
+## Contact & API
 
-- **Server-side email delivery** via Resend with `replyTo` set to the submitter's email, including name, email, category, idea, and ISO timestamp.
-- **Validation**: Client- and server-side validation for required fields, email format, character bounds, and category allowlist.
-- **Spam protection**: Hidden honeypot field (`companyWebsite`), minimum form-fill timing check, and per-IP sliding-window rate limiting (`5` requests / `10` minutes).
-- **Duplicate prevention**: Client-side in-flight lock + fingerprint check, plus server-side SHA-256 fingerprint deduplication (`5`-minute window).
-- **Honest error handling**: Never fakes successful submissions; returns explicit `503`/`502` errors if `RESEND_API_KEY` is missing or Resend rejects delivery.
+- **Primary Contact Flow (`#build-form`)**: Visitors click the **Connect to → Gmail (`adityamandre133@gmail.com`)** box, which opens Gmail compose directly addressed to `adityamandre133@gmail.com`.
+- **Optional Email API (`POST /api/submit`)**: Server-side Resend handler with input validation, honeypot/timing checks, per-IP rate limiting, and SHA-256 duplicate-submission prevention.
 
 ---
 
 ## Deployment (Vercel / Node)
 
-1. Push this repository to GitHub.
+1. Push to `https://github.com/adityamandre25/protoscale`.
 2. Import the repository in Vercel (or your Node hosting provider).
-3. Add `RESEND_API_KEY`, `RESEND_FROM_EMAIL`, and `CONTACT_TO_EMAIL` in Project Environment Variables.
+3. Optionally add `RESEND_API_KEY`, `RESEND_FROM_EMAIL`, and `CONTACT_TO_EMAIL` if you enable `POST /api/submit`.
 4. Deploy.
