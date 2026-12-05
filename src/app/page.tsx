@@ -3,7 +3,7 @@ import { Hero } from "@/components/Hero";
 import { Philosophy } from "@/components/Philosophy";
 import { Capabilities } from "@/components/Capabilities";
 import { Process } from "@/components/Process";
-import { ProjectForm } from "@/components/ProjectForm";
+import { ConnectSection } from "@/components/ConnectSection";
 import { Closing } from "@/components/Closing";
 
 export default function Home() {
@@ -15,7 +15,7 @@ export default function Home() {
         <Philosophy />
         <Capabilities />
         <Process />
-        <ProjectForm />
+        <ConnectSection />
       </main>
       <Closing />
     </div>

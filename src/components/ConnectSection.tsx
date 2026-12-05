@@ -4,7 +4,7 @@ import { Reveal } from "./Reveal";
 const GMAIL_COMPOSE_URL =
   "https://mail.google.com/mail/?view=cm&fs=1&to=adityamandre133@gmail.com";
 
-export function ProjectForm() {
+export function ConnectSection() {
   return (
     <section
       id="build-form"
